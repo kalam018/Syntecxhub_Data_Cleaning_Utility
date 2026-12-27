@@ -1,0 +1,10 @@
+
+Customer_ID,Customer Name,Age,City,Purchase_Amount,Join_Date
+101,Arun,25,Chennai,1500,2026-01-10
+102, Priya ,,,2500,2026-01-12
+103,Rahul,30,Trichy,,2026-01-15
+104,Meena,28,Chennai,1800,15-01-2026
+101,Arun,25,Chennai,1500,2026-01-10
+106,Karthik,unknown,Madurai,3200,2026-01-20
+107,Divya,26,,2100,2026-01-22
+108,Suresh,35,Trichy,4000,invalid
